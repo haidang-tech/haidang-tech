@@ -35,10 +35,13 @@ Bridging the gap between data-driven technology and business decision-making. Pa
 
 ### 📌 Featured Data & AI Projects
 
-* 🤖 **[DUE AI Student Assistant]**: RAG system combining semantic search with Qdrant vector database, embedding models, and LLM orchestration.
-* 👁️ **[Automated Waste Classification]**: Computer vision pipeline using fine-tuned YOLOv8 for multi-class object detection, counting, and dataset metrics evaluation.
-* 📦 **[ANFISH Database & Analytics]**: Relational schema design, automated transactional procedures, triggers, and inventory reporting on SQL Server.
-* 🕷️ **[Data Scraping & ETL Pipeline]**: Automated extraction using Scrapy/Selenium, data wrangling with Pandas/NumPy, and visualization reports.
+🩸 [DUE Blood Donation Management System]: Developing a blood donation management platform for DUE students. Features include campaign management, student registration, registration tracking, identity verification, medical screening, donation management, role-based access control (RBAC), and analytics dashboards. Built with Next.js, Prisma, and PostgreSQL.
+
+🚗 [Lái Đi – Self-Drive Car Rental Platform]: Developing a car rental management website for self-drive services in Da Nang. Covers vehicle discovery, availability search, rental booking, customer management, vehicle management, rental workflows, and administrative operations.
+
+🤖 [AI-Powered Facebook Content Automation]: Building an AI agent workflow using OpenBot and Meta Graph API. Automates content generation and streamlines Facebook Fanpage publishing through MCP integration and human approval workflows.
+
+🏭 [Odoo ERP – Inventory & Manufacturing Management]: Implementing an ERP solution with Odoo, focusing on inventory management, manufacturing workflows, production data simulation, and interactive business intelligence dashboards.
 
 ---
 
