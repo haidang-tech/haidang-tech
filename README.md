@@ -48,4 +48,4 @@ Bridging the gap between data-driven technology and business decision-making. Pa
 ### 📬 Connect with Me
 
 * 📧 Email: `haidang.130906@gmail.com`
-* 🌐 LinkedIn: *www.linkedin.com/in/hải-đăng-phan-nguyễn-08b666381*
+
