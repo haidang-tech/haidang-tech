@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=haidang130906-tech&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=haidang-tech&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </div>
 
 <br/>
