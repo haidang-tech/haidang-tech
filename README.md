@@ -24,7 +24,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haidang130906-tech&show_icons=false&include_all_commits=true&count_private=true&bg_color=090d16&border_color=1e293b&title_color=94a3b8&text_color=f8fafc&hide_rank=true" width="100%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=haidang-tech&show_icons=false&include_all_commits=true&count_private=true&bg_color=090d16&border_color=1e293b&title_color=94a3b8&text_color=f8fafc&hide_rank=true" width="100%" alt="GitHub Stats" />
 </div>
 
 <br/>
@@ -37,7 +37,7 @@
 
 <div align="center">
   <sub><b>ACTIVITY PULSE</b></sub><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haidang130906-tech&bg_color=090d16&color=38bdf8&line=6366f1&point=f8fafc&area=true&area_color=1e293b&hide_border=false&border_color=1e293b" width="100%" alt="Activity Pulse" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haidang-tech&bg_color=090d16&color=38bdf8&line=6366f1&point=f8fafc&area=true&area_color=1e293b&hide_border=false&border_color=1e293b" width="100%" alt="Activity Pulse" />
 </div>
 
 <br/>
@@ -67,5 +67,5 @@
 <br/>
 
 <div align="center">
-  <sub><b>PHAN NGUYEN HAI DANG</b> • DA NANG, VIETNAM • <a href="mailto:haidang.130906@gmail.com">EMAIL</a> • <a href="https://github.com/haidang130906-tech">GITHUB</a></sub>
+  <sub><b>PHAN NGUYEN HAI DANG</b> • DA NANG, VIETNAM • <a href="mailto:haidang.130906@gmail.com">EMAIL</a> • <a href="https://github.com/haidang-tech">GITHUB</a></sub>
 </div>
