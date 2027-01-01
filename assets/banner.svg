@@ -1,0 +1,64 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070910" />
+      <stop offset="0.5" stop-color="#0B0F1A" />
+      <stop offset="1" stop-color="#070910" />
+    </linearGradient>
+    
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 150) rotate(90) scale(160 280)">
+      <stop stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 170) rotate(90) scale(160 280)">
+      <stop stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="1000" height="320" rx="12" fill="url(#bg)" />
+  <rect width="1000" height="320" rx="12" fill="url(#glowPurple)" />
+  <rect width="1000" height="320" rx="12" fill="url(#glowCyan)" />
+
+  
+  <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="11.25" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <path d="M24 44V24H44" stroke="#64748B" stroke-width="2" stroke-linecap="square" />
+  <path d="M976 44V24H956" stroke="#64748B" stroke-width="2" stroke-linecap="square" />
+  <path d="M24 276V296H44" stroke="#64748B" stroke-width="2" stroke-linecap="square" />
+  <path d="M976 276V296H956" stroke="#64748B" stroke-width="2" stroke-linecap="square" />
+
+  
+  <circle cx="140" cy="80" r="1.5" fill="#94A3B8" opacity="0.6" />
+  <circle cx="860" cy="90" r="1.5" fill="#38BDF8" opacity="0.6" />
+  <circle cx="210" cy="230" r="1" fill="#A855F7" opacity="0.5" />
+  <circle cx="790" cy="240" r="1.5" fill="#94A3B8" opacity="0.4" />
+  <circle cx="500" cy="60" r="1" fill="#E2E8F0" opacity="0.5" />
+
+  
+  <text x="500" y="138" text-anchor="middle" fill="#FFFFFF" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="12">
+    HAI DANG
+  </text>
+
+  
+  <line x1="360" y1="162" x2="640" y2="162" stroke="#334155" stroke-width="1" />
+
+  
+  <text x="500" y="192" text-anchor="middle" fill="#CBD5E1" font-family="&#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="5">
+    DATA SCIENTIST &amp; ENGINEER
+  </text>
+
+  
+  <text x="500" y="224" text-anchor="middle" fill="#64748B" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="13" letter-spacing="2">
+    MIS UNDERGRADUATE (DUE) • ETL PIPELINES • MACHINE LEARNING
+  </text>
+  
+  
+  <text x="500" y="252" text-anchor="middle" fill="#475569" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11" letter-spacing="2">
+    github.com/haidang130906-tech
+  </text>
+</svg>

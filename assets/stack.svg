@@ -1,0 +1,45 @@
+<svg width="1000" height="115" viewBox="0 0 1000 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="115" rx="10" fill="#090D16" stroke="#1E293B" stroke-width="1" />
+  
+  
+  <text x="24" y="28" fill="#64748B" font-family="&#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="2">
+    STACK ANALYTICS
+  </text>
+
+  
+  <clipPath id="barClip">
+    <rect x="24" y="42" width="952" height="8" rx="4" />
+  </clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="24" y="42" width="333" height="8" fill="#38BDF8" /> 
+    <rect x="357" y="42" width="238" height="8" fill="#F43F5E" /> 
+    <rect x="595" y="42" width="143" height="8" fill="#A855F7" /> 
+    <rect x="738" y="42" width="143" height="8" fill="#10B981" /> 
+    <rect x="881" y="42" width="95" height="8" fill="#FACC15" /> 
+  </g>
+
+  
+  <circle cx="30" cy="74" r="4" fill="#38BDF8" />
+  <text x="42" y="78" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">Python</text>
+  <text x="88" y="78" fill="#64748B" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">35%</text>
+
+  <circle cx="220" cy="74" r="4" fill="#F43F5E" />
+  <text x="232" y="78" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">SQL Server / PostgreSQL</text>
+  <text x="380" y="78" fill="#64748B" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">25%</text>
+
+  <circle cx="480" cy="74" r="4" fill="#A855F7" />
+  <text x="492" y="78" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">C++</text>
+  <text x="522" y="78" fill="#64748B" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">15%</text>
+
+  <circle cx="640" cy="74" r="4" fill="#10B981" />
+  <text x="652" y="78" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">TypeScript / Next.js</text>
+  <text x="772" y="78" fill="#64748B" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">15%</text>
+
+  <circle cx="840" cy="74" r="4" fill="#FACC15" />
+  <text x="852" y="78" fill="#E2E8F0" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="12" font-weight="600">BI &amp; Others</text>
+  <text x="920" y="78" fill="#64748B" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">10%</text>
+
+  
+  <circle cx="30" cy="96" r="3" fill="#64748B" />
+  <text x="42" y="100" fill="#94A3B8" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="11">Pandas • NumPy • Scikit-learn • PyTorch • OpenCV • Qdrant • Docker • Git • Prisma</text>
+</svg>
